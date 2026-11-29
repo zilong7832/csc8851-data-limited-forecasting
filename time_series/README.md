@@ -1,5 +1,7 @@
 # Daily recurrence, error persistence and oil-temperature peaks
 
+[Completed supplementary results and original server tables](results/README.md) include both periods, per-seed errors, paired intervals, and daily peak measurements.
+
 ## Reproduce the tables
 
 From the project root, run the original GPU study as described in the top-level README and extract its Team17_RESULTS.zip. Use that extracted directory as the first argument below. The preparation step copies the original inputs and weights into a fresh directory and records checksums. It also supports independently reproduced original weights.

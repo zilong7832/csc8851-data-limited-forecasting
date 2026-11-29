@@ -1,0 +1,12 @@
+{
+  "cuda": "13.2",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "inputs_sha256": "a340c569cc1af0462aa096623f6bd26e299b485443d4750aac975374db2747b2",
+  "later_rows": [
+    14400,
+    17280
+  ],
+  "numpy": "2.4.2",
+  "pandas": "3.0.5",
+  "torch": "2.14.1"
+}

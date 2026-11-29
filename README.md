@@ -6,7 +6,7 @@ CSC 8851 Deep Learning, Georgia State University, Fall 2026. Zilong Zhang, Team 
 
 [Final results, per-seed scores and validation records](results/final/README.md). The normalized direct linear model attained the lowest mean held-out MAE in 11 of 12 data settings. On ETTh1 at 24 hours and 25% history, window normalization reduced patch Transformer MAE from 9.150 to 1.329 °C.
 
-The [time-series extension](time_series/README.md) adds classical seasonal forecasts, paired comparisons, daily-peak and error diagnostics, and the prespecified later-period residual-patch experiment.
+The [completed time-series extension](time_series/results/README.md) tests the seasonal-residual patch model on 120 later days. It improves on the daily reference in 12/12 settings and on the same patch encoder in 5/12. Normalized linear leads all eight later-period methods in all 12 settings.
 
 ## Final study on a GPU server
 
