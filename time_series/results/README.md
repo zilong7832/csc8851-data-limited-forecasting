@@ -15,4 +15,6 @@ For ETTh2 with 90 training days and a 96-hour horizon, later MAE in °C is 5.023
 | lead_mae.csv.gz, first_origin_curves.csv.gz | Error by lead, and the complete first-origin forecast curves |
 | manifest.json, COMPLETE.json | Server environment, counts and hashes for the uncompressed return files and selected checkpoint weights |
 
-The data and code in the [experiment instructions](../README.md) reproduce the results. Running the server experiment regenerates the weights. The CSVs in gzip files are byte-for-byte identical to the uncompressed outputs after decompression. Independent CPU inference from the returned weights reproduced all 336 server MAE and RMSE entries within 0.00007°C and all 96 paired interval endpoints within 0.00005°C.
+The data and code in the [experiment instructions](../README.md) reproduce the results. Running the server experiment regenerates the weights. The CSVs in gzip files are byte-for-byte identical to the uncompressed outputs after decompression. Independent CPU inference from the returned weights reproduced all 336 server MAE and RMSE entries within 0.00007°C and the endpoints of all 96 paired intervals within 0.00005°C.
+
+Run `python time_series/results/plot_results.py --out figures` from the repository root to render the primary forest plot, the cross-period peak scatter and the first-day forecast overlay in PDF and PNG format.
