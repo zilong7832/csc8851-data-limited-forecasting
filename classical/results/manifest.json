@@ -1,0 +1,27 @@
+{
+  "data_sha256": {
+    "ETTh1": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "ETTh2": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b"
+  },
+  "lookback": 168,
+  "period": 24,
+  "validation_rows": [
+    8640,
+    11520
+  ],
+  "test_blocks": {
+    "original": [
+      11520,
+      14400
+    ],
+    "later": [
+      14400,
+      17280
+    ]
+  },
+  "python": "3.12.2",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "statsmodels": "0.14.2",
+  "comparison": "Retrospective classical extension; original and later outcomes had previously been inspected."
+}

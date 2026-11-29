@@ -1,10 +1,16 @@
-# Small Transformers for Data-Limited Time Series Forecasting
+# Patch Transformers vs. Classical Time Series Models
 
 CSC 8851 Deep Learning, Georgia State University, Fall 2026. Zilong Zhang, Team 17.
 
-## Completed study
+## Oil-temperature forecasting with limited training history
 
-[Final results, per-seed scores and validation records](results/final/README.md). The normalized direct linear model attained the lowest mean held-out MAE in 11 of 12 data settings. On ETTh1 at 24 hours and 25% history, window normalization reduced patch Transformer MAE from 9.150 to 1.329 °C.
+[Ten-method comparison and CPU reproduction instructions](classical/README.md) · [Per-setting MAE and RMSE](classical/results/ten_method_scores.csv) · [Paired intervals](classical/results/paired_patch_classical.csv).
+
+With the same seven observed days, normalized linear wins 9/12 original and 12/12 later settings among ten methods. Seasonal AR wins the other three original settings. On later dates, both patch Transformers beat Holt–Winters in all twelve settings. Direct patch beats SARIMA in nine, and residual patch in eight. The two newly fitted classical families form a retrospective extension.
+
+## Earlier benchmarks
+
+[Final results, per-seed scores and validation records](results/final/README.md). The normalized direct linear model attained the lowest mean held-out MAE in 11 of 12 settings in the original five-method comparison. On ETTh1 at 24 hours and 25% history, window normalization reduced patch Transformer MAE from 9.150 to 1.329 °C.
 
 The [completed time-series extension](time_series/results/README.md) tests the seasonal-residual patch model on 120 later days. It improves on the daily reference in 12/12 settings and on the same patch encoder in 5/12. Normalized linear leads all eight later-period methods in all 12 settings.
 
